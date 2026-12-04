@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <path
+    d="M133 27 H73 C1 27 1 133 73 133 H133"
+    stroke="#80602E"
+    stroke-width="12"
+    stroke-linecap="round"
+    fill="none"
+  />
+  <path
+    d="M44 80 H80 M62 62 V98"
+    stroke="#80602E"
+    stroke-width="8"
+    stroke-linecap="round"
+    fill="none"
+  />
+  <path
+    d="M99 80 H135"
+    stroke="#80602E"
+    stroke-width="8"
+    stroke-linecap="round"
+    fill="none"
+  />
+</svg>
